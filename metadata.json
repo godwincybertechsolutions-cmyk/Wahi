@@ -1,0 +1,6 @@
+{
+  "name": "Wahi - M-Pesa Loans",
+  "description": "Premium, trustworthy mobile loan application for Wahi with M-Pesa statement analysis, live tier sliders, STK push payment simulation, and repayment flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
